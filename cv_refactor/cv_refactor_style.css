@@ -174,7 +174,19 @@ img {
     height: 10mm;
 }
 
-.about 
+.about{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 30mm;
+    padding-top: 10mm;
+    padding-bottom: 5mm;
+    gap: 5mm
+}
+.about-img{
+    flex-basis: 50mm;
+}
+.about-text
 {
     align-self: center;
     align-content: center;

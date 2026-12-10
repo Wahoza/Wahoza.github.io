@@ -281,6 +281,7 @@ section{
     gap: 2rem;
     grid-template-columns: repeat(auto-fit, minmax(min(100% , max(300px, 50%/ 1.2)), 1fr));
 }
+
 .grid-card{
     border: 2px solid var(--color-border-base);
     border-radius: 3rem;
