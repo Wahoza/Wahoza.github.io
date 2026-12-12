@@ -39,7 +39,7 @@ experienceSection.innerHTML += skillsString;
 
 var achievementArray = [];
 achievementArray.push(
-    {name: 'Train of Thought', id: 'tot-card', description: 'Finalist in the Subotron Pitch Competition (still in progress)', awardLink: 'https://subotron.com/'}
+    {name: 'Train of Thought', id: 'tot-card', description: 'Finalist in the Subotron Pitch Competition 2026', awardLink: 'https://subotron.com/'}
 )
 achievementArray.push(
     {name: 'Bureaucracy', id: 'bureaucracy-card', description: 'Winner of its subcategory at the Truth, Lies & Democracy GameJam at the Belvedere in Vienna', awardLink: 'https://capitalofdemocracy.eu/vienna2025/'}

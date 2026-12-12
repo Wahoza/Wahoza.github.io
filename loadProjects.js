@@ -6,7 +6,7 @@ projArray.push(
         img: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4994410/2f432eacce5c2be6f998e69d89e478513314ca41/header.jpg',
         name: 'Train of Thought - Murder on the Silver Line', 
         id: 'tot-card',
-        description: 'Train of Thought – Murder on the Silver Line is a narrative-driven detective mystery game that combines exploration, puzzles and logical deduction into a handcrafted whodunit experience. Was on display at the Level Up & FH-Werkschau in Salzburg and is a finalist in the current Subotron Pitch Competition.', 
+        description: 'Train of Thought – Murder on the Silver Line is a narrative-driven detective mystery game that combines exploration, puzzles and logical deduction into a handcrafted whodunit experience. Was on display at the Level Up & FH-Werkschau in Salzburg and is a finalist in the 2026 Subotron Pitch Competition.', 
         projectLink: 'https://store.steampowered.com/app/4994410/Train_of_Thought_Murder_on_the_Silver_Line_ACADEMIC_VERSION/', 
         tags: ["Unity", "C#" , "Shadergraph", "WWISE", "Single-Player" ,"Detective", "Investigation" , "MMP"]
     }
